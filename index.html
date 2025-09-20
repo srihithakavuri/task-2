@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Frontend Project</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Internship Project</h1>
+    <nav>
+      <ul>
+        <li><a href="#contact">Contact Form</a></li>
+        <li><a href="#todo">To-Do List</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- Contact Form -->
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <span id="nameError" class="error"></span>
+
+        <input type="email" id="email" placeholder="Your Email">
+        <span id="emailError" class="error"></span>
+
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <span id="messageError" class="error"></span>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- To-Do List -->
+    <section id="todo">
+      <h2>Dynamic To-Do List</h2>
+      <div class="todo-container">
+        <input type="text" id="todoInput" placeholder="Add a new task">
+        <button id="addTodo">Add</button>
+      </div>
+      <ul class="todo-list" id="todoList"></ul>
+    </section>
+  </div>
+
+  <footer>
+    <p>✨ Built with HTML, CSS, and JavaScript during Internship ✨</p>
+  </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
